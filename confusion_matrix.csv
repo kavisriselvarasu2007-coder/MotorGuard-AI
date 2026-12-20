@@ -1,0 +1,5 @@
+,Ball,Inner Race,Normal,Outer Race
+Ball,12,0,0,0
+Inner Race,0,12,0,0
+Normal,0,0,24,0
+Outer Race,0,0,0,12
